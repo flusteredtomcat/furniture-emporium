@@ -1,0 +1,51 @@
+body {
+  background-color: gainsboro;
+}
+
+button {
+  display: flex;
+  color: white;
+  background-color: green;
+  border-color: green;
+  width: 500px;
+  height: 50px;
+  border-radius: 8px;
+  margin: 5px;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  margin: 1px;
+  padding: 1px;
+}
+
+h2 {
+  margin: 10px;
+  padding: 5px;
+}
+
+p {
+  margin: 5px;
+  padding: 5px;
+}
+
+.summary {
+  margin: 10px;
+  padding: 5px;
+  font: helvetica;
+  font-size: 14px;
+}
+
+article {
+  background-color: white;
+  width: 700px;
+  border-radius: 8px;
+}
+
+.originalPrice {
+  color: green;
+  margin: 5px;
+  padding: 5px;
+}
